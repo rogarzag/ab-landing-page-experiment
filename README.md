@@ -1,21 +1,17 @@
 # A/B Landing Page Experiment
 
-**Author:** [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)  
-**Professional focus:** Public & International Affairs · Business Analysis · Data Analytics  
-**Portfolio page:** [A/B Landing Page Experiment](https://rogarzag.github.io/projects/ab-landing-page/)  
-**GitHub repository:** [ab-landing-page-experiment](https://github.com/rogarzag/ab-landing-page-experiment)  
+Page B converted more visitors. I compared 40,000 observations to assess how much the landing page and traffic source mattered.
+
+[View case study](https://rogarzag.github.io/projects/ab-landing-page/) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
+
+<details>
+<summary>Project context and scope</summary>
+
 **Project focus:** Data Analytics · A/B Testing · Conversion Rates · Statistical Tests  
 **Project context:** Data Analytics portfolio project  
-**Data / project coverage:** 40,000 user observations; experiment dates not specified in the project data summary  
-**Professional links:** [GitHub profile](https://github.com/rogarzag) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Professional Website](https://rogarzag.github.io/)
+**Data / project coverage:** 40,000 user observations; experiment dates not specified in the project data summary
 
-## Project Overview
-
-
-
-This project evaluates an A/B experiment conducted on two landing page versions, **A** and **B**, to determine which version performs better in terms of **conversion rate** and **average spending among converted users**.
-
-The analysis also checks whether conversion differs by **traffic source** or **user type**. Statistical tests are used to see whether the differences in the data are strong enough to be meaningful.
+</details>
 
 ## Business Questions
 
