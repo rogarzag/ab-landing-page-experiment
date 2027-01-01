@@ -1,6 +1,6 @@
 # A/B Landing Page Experiment
 
-Page B converted more visitors. I compared 40,000 observations to assess how much the landing page and traffic source mattered.
+Page B converted **15.96%** of visitors versus **12.57%** for Page A across a 40,000-observation experiment. Spending among buyers was also higher on B. I recommended prioritizing B and keeping acquisition budgets under review because traffic source had little practical effect.
 
 [View case study](https://rogarzag.github.io/projects/ab-landing-page/) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
 
